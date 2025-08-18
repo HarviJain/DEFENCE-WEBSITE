@@ -1,12 +1,12 @@
-# Core Requirements
-Flask==2.3.2
+# Core Requirements (Updated for compatibility)
+Flask==2.0.3  # Downgraded for greenlet compatibility
 Flask-SQLAlchemy==3.0.3
 psycopg2-binary==2.9.7
 python-dotenv==1.0.0
 requests==2.31.0
 
-# Database
-SQLAlchemy==2.0.19
+# Database (Compatible versions)
+SQLAlchemy==1.4.46  # Downgraded for Flask 2.0.3 compatibility
 Flask-Migrate==4.0.4
 
 # Authentication
@@ -29,6 +29,12 @@ Flask-Assets==2.0
 cssmin==0.2.0
 jsmin==3.0.1
 
-# Production
+# Production (Stable versions)
 gunicorn==20.1.0
 greenlet==2.0.2
+gevent==21.12.0  # Explicitly added for worker compatibility
+
+# Additional dependencies for stability
+Werkzeug==2.0.3  # Pinned for Flask 2.0.3
+itsdangerous==2.0.1
+Jinja2==3.0.3
