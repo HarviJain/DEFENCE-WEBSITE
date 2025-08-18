@@ -1,40 +1,4 @@
-# Core Requirements (Python 3.9 compatible)
 Flask==2.0.3
-Flask-SQLAlchemy==3.0.3
-psycopg2-binary==2.9.7
-python-dotenv==1.0.0
-requests==2.31.0
-
-# Database
-SQLAlchemy==1.4.46  # Compatible with Flask 2.0.3
-Flask-Migrate==4.0.4
-
-# Authentication
-Flask-Login==0.6.2
-Flask-Session==0.4.0
-
-# Forms
-Flask-WTF==1.1.1
-WTForms==3.0.1
-
-# Email
-Flask-Mail==0.9.1
-
-# Security
-Flask-Talisman==1.0.0
-Flask-SeaSurf==1.1.1
-
-# Frontend Helpers
-Flask-Assets==2.0
-cssmin==0.2.0
-jsmin==3.0.1
-
-# Production (Stable versions)
-gunicorn==20.1.0
-greenlet==2.0.2
-gevent==21.12.0
-
-# Runtime dependencies
 Werkzeug==2.0.3
 Jinja2==3.0.3
 itsdangerous==2.0.1
